@@ -24,3 +24,15 @@ Today I learned:
 - Local repository and remote repository are different.
 - git pull updates my local repository.
 - Git tracks changes through commits.
+
+## Day 3
+
+Created the first Python project structure.
+
+Learned:
+
+- Python projects use a structured layout.
+- src contains application code.
+- tests contains verification code.
+- pyproject.toml defines project configuration.
+- Codex needs to work inside the correct repository folder.
