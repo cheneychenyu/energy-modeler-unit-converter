@@ -38,5 +38,6 @@ Homepage = "https://github.com/your-username/energy-modeler-unit-converter"
 Issues = "https://github.com/your-username/energy-modeler-unit-converter/issues"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/energy_converter"]
+packages = ["src/energy_modeler_units"]
+
 
